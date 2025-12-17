@@ -1,0 +1,9 @@
+langchain
+python-dotenv
+ipykernel
+langchain-community
+pypdf
+langchain-core
+chromadb
+streamlit
+duckduckgo-search
